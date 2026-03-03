@@ -1,0 +1,34 @@
+[
+  {
+    "baike": "Highlight Schema",
+    "tag_title": "json { \"baike\": \"词",
+    "tag_belong": "json { \"baike\": \"词条名\", \"tag_title\": \"可记忆、吸引注意的短标签\", \"tag_belong\": \"原始句子\", \"tag_content\": \"包含原始句子的上下文段落\", \"tag_catalog\": \"目录路径（例如：形态特征_性别与遗传）\", \"tag_type\": \"摘要 | 猎奇/冷知识 | 特征/核心内容 | 与用户强相关 | 未解之谜\" }",
+    "tag_content": "json { \"baike\": \"词条名\", \"tag_title\":",
+    "tag_catalog": "未分类",
+    "tag_type": "摘要"
+  },
+  {
+    "baike": "Highlight Schema",
+    "tag_title": "Each highlight ite",
+    "tag_belong": "Each highlight item uses this schema:",
+    "tag_content": "Each highlight item uses this schema:",
+    "tag_catalog": "未分类",
+    "tag_type": "特征/核心内容"
+  },
+  {
+    "baike": "Highlight Schema",
+    "tag_title": "Constraints:",
+    "tag_belong": "Constraints:",
+    "tag_content": "Constraints:",
+    "tag_catalog": "未分类",
+    "tag_type": "猎奇/冷知识"
+  },
+  {
+    "baike": "Highlight Schema",
+    "tag_title": "tag_type must be o",
+    "tag_belong": "tag_type must be one of the 5 fixed values. - tag_belong must be quoted from source markdown sentence. - tag_content should preserve complete semantics and remain concise. - One baike entry should output 5-10 items.",
+    "tag_content": "tag_type must be one of the 5 fixed values. - tag_belong must be quoted from source markdown sentence. - tag_content should preserve complete semantics and remain concise. - One baike entry should output 5-10 items.",
+    "tag_catalog": "未分类",
+    "tag_type": "特征/核心内容"
+  }
+]

@@ -1,0 +1,5 @@
+version: 1
+interface:
+  display_name: Baike Highlight Extractor
+  short_description: Extract concise encyclopedia highlights and card views
+  default_prompt: Extract 5-10 highlight snippets from baike markdown into the fixed tag schema and generate knowledge cards.

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吼猴 - 知识卡片</title>
+<style>
+:root {
+  --bg: #efefef;
+  --card: #f7f7f7;
+  --text: #1d1d1f;
+  --sub: #666;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "PingFang SC","Noto Sans SC",sans-serif; background: var(--bg); color: var(--text); }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 20px; }
+h1 { margin: 0 0 16px; font-size: 30px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+.card { background: var(--card); border-radius: 20px; padding: 16px; box-shadow: 0 2px 10px rgba(0,0,0,.05); }
+.catalog { font-size: 14px; color: #333; font-weight: 700; margin-bottom: 12px; }
+.type-mark { color: #f1462f; font-size: 15px; font-weight: 700; margin: -6px 0 10px; }
+.cover { width: 100%; height: 210px; object-fit: cover; border-radius: 12px; display: block; background: #dedede; margin-bottom: 14px; }
+.placeholder {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 16px;
+  color: #235f47;
+  font-weight: 700;
+  background: linear-gradient(140deg,#efe8dc,#dfebf6);
+  border: 1px solid #bdd7f0;
+}
+.gen-title { font-size: 14px; color: #2f6ea2; }
+.gen-prompt { font-size: 18px; color: #1f1f1f; text-align: center; line-height: 1.4; }
+h3 { margin: 0 0 8px; font-size: 22px; line-height: 1.35; }
+p { margin: 0; color: var(--sub); font-size: 18px; line-height: 1.55; }
+@media (max-width: 720px) {
+  h1 { font-size: 24px; }
+  .cover { height: 180px; }
+  h3 { font-size: 20px; }
+  p { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>吼猴 · 精华知识卡</h1>
+    <section class="grid">
+            <article class="card">
+              <div class="catalog">摘要 ›</div>
+              <div class='type-mark'>摘要</div>
+              <div class="cover placeholder"><div class="gen-title">根据文字生成图片</div><div class="gen-prompt">吼猴</div></div>
+              <h3>🔖 吼猴</h3>
+              <p>其显著特征是身体两侧覆盖着长而浓密的金黄色至红褐色毛发</p>
+            </article>
+            
+            <article class="card">
+              <div class="catalog">行为习性_活动规律 ›</div>
+              
+              <div class="cover placeholder"><div class="gen-title">根据文字生成图片</div><div class="gen-prompt">由于食性导致的能量摄入有限，它们大部分时间处</div></div>
+              <h3>🔖 由于食性导致的能量摄入有限，它们大部分时间处</h3>
+              <p>鬃毛吼猴属于日行性动物，但活动时间相对较短。由于食性导致的能量摄入有限，它们大部分时间（约75%-80%）处于休息或睡眠状态。每天的活跃时间主要集中在清晨觅食和黄昏前后的社交活动上[[1]]。它们在树冠层中移动缓慢，主要通过四肢攀爬和悬挂移动，很少跳跃。尾巴是它们重要的辅助工具，不仅用于支撑身体，还能帮助它们在树枝间保持平衡[[3]]。</p>
+            </article>
+            
+            <article class="card">
+              <div class="catalog">形态特征_特殊构造 ›</div>
+              
+              <div class="cover placeholder"><div class="gen-title">根据文字生成图片</div><div class="gen-prompt">这种结构使得雄性吼猴能够发出低沉、洪亮的吼叫</div></div>
+              <h3>🔖 这种结构使得雄性吼猴能够发出低沉、洪亮的吼叫</h3>
+              <p>雄性鬃毛吼猴拥有独一无二的发声器官——舌骨。这块骨头呈U型或盒状，位于喉部下方，连接着四个气囊。当空气通过扩张的喉部时，舌骨空腔产生共鸣，将声音放大。这种结构使得雄性吼猴能够发出低沉、洪亮的吼叫声，其音量之大甚至能盖过电锯的噪音[[4]]。</p>
+            </article>
+            
+            <article class="card">
+              <div class="catalog">行为习性_觅食行为 ›</div>
+              
+              <div class="cover placeholder"><div class="gen-title">根据文字生成图片</div><div class="gen-prompt">这点和你最相关：它们倾向于选择嫩叶而非老叶，</div></div>
+              <h3>🔖 这点和你最相关：它们倾向于选择嫩叶而非老叶，</h3>
+              <p>鬃毛吼猴是严格的素食者，主要以树叶为食，树叶占其饮食的50%至75%。它们也会食用果实（约占25%）和花朵，特别是在果实稀缺的季节[[1]]。它们倾向于选择嫩叶而非老叶，因为嫩叶含有更高的蛋白质和更少的单宁酸等防御性毒素，且更容易消化。无花果是它们最喜欢的果实之一。虽然食物来源丰富，但树叶和未成熟果实的能量密度较低，这限制了它们的代谢率[[1]]。</p>
+            </article>
+            
+            <article class="card">
+              <div class="catalog">形态特征_外貌特征 ›</div>
+              
+              <div class="cover placeholder"><div class="gen-title">根据文字生成图片</div><div class="gen-prompt">成年雄性体长通常在-厘米之间，尾长-厘米，体</div></div>
+              <h3>🔖 成年雄性体长通常在-厘米之间，尾长-厘米，体</h3>
+              <p>鬃毛吼猴是中美洲体型最大的灵长类动物之一，具有显著的雌雄二型性特征。雄性体型明显大于雌性。成年雄性体长通常在47-63厘米之间，尾长60-70厘米，体重可达4.5-9.8公斤；雌性体长46-60厘米，尾长55-66厘米，体重3.1-7.6公斤[[1]]。</p>
+            </article>
+            
+            <article class="card">
+              <div class="catalog">形态特征_特殊构造 ›</div>
+              
+              <div class="cover placeholder"><div class="gen-title">根据文字生成图片</div><div class="gen-prompt">它们拥有巨大的盲肠和结肠，内部共生着大量细菌</div></div>
+              <h3>🔖 它们拥有巨大的盲肠和结肠，内部共生着大量细菌</h3>
+              <p>作为以树叶为主食的动物，鬃毛吼猴演化出了适应高纤维素饮食的消化系统。它们拥有巨大的盲肠和结肠，内部共生着大量细菌，能够分解树叶中的纤维素并合成维生素B。为了容纳这些微生物和发酵过程中产生的气体，它们的腹部往往显得圆鼓[[4]]。</p>
+            </article>
+            
+            <article class="card">
+              <div class="catalog">主要价值 ›</div>
+              
+              <div class="cover placeholder"><div class="gen-title">根据文字生成图片</div><div class="gen-prompt">作为对环境变化敏感的大型树栖动物，它们的种群</div></div>
+              <h3>🔖 作为对环境变化敏感的大型树栖动物，它们的种群</h3>
+              <p>鬃毛吼猴是热带雨林生态系统中的关键物种。它们大量摄食果实，未消化的种子随粪便排出，不仅增加了种子的传播距离，还通过消化道的处理（去除抑制萌发的物质）提高了种子的发芽率。此外，它们的排泄物是森林土壤营养的重要来源。作为对环境变化敏感的大型树栖动物，它们的种群状况往往反映了森林生态系统的整体健康水平[[1]]。</p>
+            </article>
+            
+            <article class="card">
+              <div class="catalog">生长繁殖 ›</div>
+              
+              <div class="cover placeholder"><div class="gen-title">根据文字生成图片</div><div class="gen-prompt">幼猴主要由母亲照顾，最初几个月会骑在母亲背上</div></div>
+              <h3>🔖 幼猴主要由母亲照顾，最初几个月会骑在母亲背上</h3>
+              <p>幼猴出生时毛发呈银色，几天后转为淡金色，随着成长毛色逐渐变深，最终呈现出成体特征。幼猴主要由母亲照顾，最初几个月会骑在母亲背上，断奶期约为6个月。幼猴的生存率较低，约30%能活到1岁[[1]]。雌性通常在3岁左右达到性成熟，雄性则稍晚，约为3.5岁[[1]]。</p>
+            </article>
+            </section>
+  </main>
+</body>
+</html>

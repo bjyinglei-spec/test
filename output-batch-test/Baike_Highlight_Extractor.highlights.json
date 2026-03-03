@@ -1,0 +1,42 @@
+[
+  {
+    "baike": "Baike Highlight Extractor",
+    "tag_title": "Run the extractor",
+    "tag_belong": "Run the extractor script on one file or a directory of files. 2. Generate 5-10 highlights per entry. 3. Enforce the required output schema: - tag_title - tag_belong - tag_content - tag_catalog - tag_type (one of: 摘要, 猎奇/冷知识, 特征/核心内容, 与用户强相关, 未解之谜) 4. Produce JSON and HTML card outputs.",
+    "tag_content": "Run the extractor script on one file",
+    "tag_catalog": "Workflow",
+    "tag_type": "摘要"
+  },
+  {
+    "baike": "Baike Highlight Extractor",
+    "tag_title": "Extract at least 5",
+    "tag_belong": "Extract at least 5 and at most 10 highlights per entry. - Prioritize these five dimensions: 1. concise summary (摘要) 2. curiosity hook (猎奇/冷知识) 3. traits/core content (特征/核心内容) 4. user relevance (与用户强相关) 5. open questions/future extension (未解之谜) - Keep tag_belong as original sentence. - Keep tag_content as complete semantic paragraph around tag_belong. - Build tag_catalog from markdown heading path (mainly ## and ###).",
+    "tag_content": "Extract at least 5 and at most 10 highlights per entry. - Prioritize these five dimensions: 1. concise summary (摘要) 2. curiosity hook (猎奇/冷知识) 3. traits/core content (特征/核心内容) 4. user relevance (与用户强相关) 5. open questions/future extension (未解之谜) - Keep tag_belong as original sentence. - Keep tag_content as complete semantic paragraph around tag_belong. - Build tag_catalog from markdown heading path (mainly ## and ###).",
+    "tag_catalog": "Selection Rules",
+    "tag_type": "猎奇/冷知识"
+  },
+  {
+    "baike": "Baike Highlight Extractor",
+    "tag_title": "name: baike-highli",
+    "tag_belong": "name: baike-highlight-extractor description: Extract 5-10 high-value highlight snippets from one or multiple encyclopedia Markdown files and output structured fields (tag_title, tag_belong, tag_content, tag_catalog, tag_type) plus visual knowledge cards. Use when input is baike/encyclopedia markdown and the goal is concise, hook-driven knowledge consumption.",
+    "tag_content": "name: baike-highlight-extractor description: Extract 5-10 high-value highlight snippets from one or multiple encyclopedia Markdown files and output structured fields (tag_title, tag_belong, tag_content, tag_catalog, tag_type) plus visual knowledge cards. Use when input is baike/encyclopedia markdown and the goal is concise, hook-driven knowledge consumption.",
+    "tag_catalog": "未分类",
+    "tag_type": "特征/核心内容"
+  },
+  {
+    "baike": "Baike Highlight Extractor",
+    "tag_title": "Run a deterministi",
+    "tag_belong": "Run a deterministic extractor that turns long encyclopedia markdown into concise highlight snippets.",
+    "tag_content": "Run a deterministic extractor that turns long encyclopedia markdown into concise highlight snippets.",
+    "tag_catalog": "未分类",
+    "tag_type": "特征/核心内容"
+  },
+  {
+    "baike": "Baike Highlight Extractor",
+    "tag_title": "Single file:",
+    "tag_belong": "Single file:",
+    "tag_content": "Single file:",
+    "tag_catalog": "Commands",
+    "tag_type": "特征/核心内容"
+  }
+]

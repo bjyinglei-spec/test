@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雷雨云 - 知识卡片</title>
+<style>
+:root {
+  --bg: #efefef;
+  --card: #f7f7f7;
+  --text: #1d1d1f;
+  --sub: #666;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "PingFang SC","Noto Sans SC",sans-serif; background: var(--bg); color: var(--text); }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 20px; }
+h1 { margin: 0 0 16px; font-size: 30px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+.card { background: var(--card); border-radius: 20px; padding: 16px; box-shadow: 0 2px 10px rgba(0,0,0,.05); }
+.catalog { font-size: 14px; color: #333; font-weight: 700; margin-bottom: 12px; }
+.type-mark { color: #f1462f; font-size: 15px; font-weight: 700; margin: -6px 0 10px; }
+.cover { width: 100%; height: 210px; object-fit: cover; border-radius: 12px; display: block; background: #dedede; margin-bottom: 14px; }
+.placeholder {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 16px;
+  color: #235f47;
+  font-weight: 700;
+  background: linear-gradient(140deg,#efe8dc,#dfebf6);
+  border: 1px solid #bdd7f0;
+}
+.gen-title { font-size: 14px; color: #2f6ea2; }
+.gen-prompt { font-size: 18px; color: #1f1f1f; text-align: center; line-height: 1.4; }
+h3 { margin: 0 0 8px; font-size: 22px; line-height: 1.35; }
+p { margin: 0; color: var(--sub); font-size: 18px; line-height: 1.55; }
+@media (max-width: 720px) {
+  h1 { font-size: 24px; }
+  .cover { height: 180px; }
+  h3 { font-size: 20px; }
+  p { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>雷雨云 · 精华知识卡</h1>
+    <section class="grid">
+            <article class="card">
+              <div class="catalog">未分类 ›</div>
+              <div class='type-mark'>摘要</div>
+              <div class="cover placeholder"><div class="gen-title">根据文字生成图片</div><div class="gen-prompt">雷雨云</div></div>
+              <h3>🔖 雷雨云</h3>
+              <p>雷雨云是强对流天气中最典型的云体，常伴随闪电、雷鸣、短时强降雨</p>
+            </article>
+            
+            <article class="card">
+              <div class="catalog">基本特征 ›</div>
+              
+              <div class="cover placeholder"><div class="gen-title">根据文字生成图片</div><div class="gen-prompt">在气象学中，雷雨云的正式名称为积雨云</div></div>
+              <h3>🔖 在气象学中，雷雨云的正式名称为积雨云</h3>
+              <p>在气象学中，雷雨云的正式名称为积雨云，属于低压不稳定环境下快速发展的对流云。</p>
+            </article>
+            
+            <article class="card">
+              <div class="catalog">成因 ›</div>
+              
+              <div class="cover placeholder"><div class="gen-title">根据文字生成图片</div><div class="gen-prompt">雷雨云起电的机制较复杂</div></div>
+              <h3>🔖 雷雨云起电的机制较复杂</h3>
+              <p>雷雨云起电的机制较复杂，通常涉及冰晶碰撞、过冷水滴分离与电荷再分配等过程。</p>
+            </article>
+            </section>
+  </main>
+</body>
+</html>
